@@ -6,6 +6,4 @@ the Output folder within each scenario. These are as follows:
   - `01_ROWSUMS.DBF`
   - `loaded_network.NET`
   - `01_LOADED_HIGHWAY_SKIMS.mat`
-  - `01_COMBINED_TRIPS.mat`
-  - `01_TRAVELTIME_COSTS.mat`
   - `01_TRAVELTIME_COSTS.DBF`
