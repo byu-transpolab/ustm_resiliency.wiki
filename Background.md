@@ -10,15 +10,15 @@ The report does not provide a methodology on how the analysis determined the tou
 
 According to interviews with UDOT staff, AEM has provided a tool to incorporate redundancy and resiliency analysis, but this tool is proprietary and UDOT cannot therefore examine or adapt its methodology. The purpose of this project is to develop and test a methodology for estimating the network redundancy of critical UDOT infrastructure assets that UDOT can use and improve going forward. The research would rely on compound destination- and mode-choice accessibility logsums derived from a regional or statewide travel demand model to examine how disabling a transportation link affects overall transportation accessibility. In a logit-style  econometric mode choice model, the probability of choosing a specific mode k from the set of all choices K is described by the ratio
 
-$$ P(k)=   \frac{\exp⁡(V_k)}{\sum_{p\in K}(\exp⁡(V_p)}$$
+![](https://user-images.githubusercontent.com/2234830/177796377-7a39b095-739d-469c-8f3e-61ef046e1e01.png)
 
 where $V_k$ is the measured relative utility of alternative $k$. In a mode choice context, the utility for each mode is a weighted function of travel time, wait time, fare, traveler attributes, and calibration parameters. Thus the probability equation attempts to compare all meaningful attributes of the alternatives against each other – modes that take longer are less likely to be chosen when the fare and other attributes are the same. The logarithm of the sum in the denominator (called the logsum)
 
-$$CS_K=\log⁡(\sum_{p\in K}(\exp⁡(V_p))$$
+![](https://user-images.githubusercontent.com/2234830/177797044-14d052c2-18c5-4b50-98a3-977a1446915f.png)
 
 has a special derived interpretation as the consumer surplus $CS$, or the total value of the choice set in $K$. A mode choice logsum represents the total value of traveling between a specific origin and destination pair by all modes. Destination choice models can then use the mode choice logsum as a generalized cost measure instead of travel times by a particular mode. For trips originating at $i$ the probability of choosing a destination $j$ from all possible destinations $J$, the probability of choosing $j$ is
 
-$$P(j)=\frac{\exp (A_j-C_{ijK})}{\sum_{l\in J}\exp⁡ (A_l-C_{ilK})}$$
+![](https://user-images.githubusercontent.com/2234830/177797307-bf91c6a8-7f4a-4441-84d0-8ea64522867f.png)
 
 where $A_j$ represents the attractiveness at $j$ and $C_{ijK}$ is the mode choice model logsum from $i$ to $j$. Formulating the destination choice model in this way means populations likely to use transit – both low-income groups as well as choice transit riders – are more likely to select destinations accessible by transit. The destination choice logsum
 therefore functions as an accessibility term that appropriately weights the attractiveness of all potential destinations with how expensive it is to reach them by all modes. Locations with lower travel times to their available destinations will have higher logsum measures, with the difference scaled by how sensitive travelers in the region are to travel times and costs.
