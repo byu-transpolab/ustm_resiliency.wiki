@@ -1,5 +1,5 @@
-The model has various outputs that are used for analysis. These will be added into 
-the Output folder within each scenario. These are as follows:
+The model has various outputs that can be used for analysis. These are added into 
+the `{scenario}/Output` folder within each scenario when it runs. These files are as follows:
 
   - `01_HIGHWAY_SKIMS.mat` Initial Highway Skims File. This includes travel time and travel distance between TAZ pairs from the base or broken networks.
   - `01_MCLS_COMBINED.mat` Combined Mode Choice Logsums. This is a matrix file for the mode choice logsum between TAZ pairs, for HBW, HBO and NHB.
