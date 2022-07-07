@@ -1,3 +1,5 @@
+The `params` folder contains model parameters for the choice models. Other model parameters, including value of time and automobile operating cost parameters, are placed directly in the model script code.
+
 ## Mode Choice
 * Alternative-Specific Constants (`MC_Constants.csv`): These function like intercepts in a linear regression model. The constants control for the observed difference between alternatives resulting from the unobserved utility; if all else is equal, the constants describe what the utility of each mode will be.
    - Transit `K_TRN`
