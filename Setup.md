@@ -7,3 +7,5 @@ This model runs using the CUBE travel demand modeling software. Clicking the `us
   - `Inputs/` Global inputs directory; contains transit, freight, and other files that do not change between scenarios. For more information on the individual files view [[Inputs Folder]].
   - `params/` Model parameters. For more information on each parameter view [[Parameters]].
   - `Reports/` Calibration and fit report files for Cube. 
+
+Details on running scenarios are given in the [[Creating and Running Scenarios]] page.
